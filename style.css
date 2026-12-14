@@ -23,3 +23,22 @@ p {
 main p {
   line-height: 1.6;
 }
+section {
+  margin: 32px 0;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 12px;
+}
+
+article {
+  margin: 16px 0;
+  padding: 12px;
+  border-bottom: 1px solid #e5d5c8;
+}
+
+footer {
+  margin-top: 40px;
+  padding: 24px;
+  background-color: #30251f;
+  color: #fff8ef;
+}
