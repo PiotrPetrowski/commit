@@ -53,3 +53,15 @@ footer {
   background-color: #30251f;
   color: #fff8ef;
 }
+.promo-banner {
+  padding: 16px;
+  background-color: #8b3a2b;
+  color: #fff8ef;
+  text-align: center;
+  font-weight: bold;
+}
+
+.promo-banner p {
+  margin: 0;
+  font-size: 1.2rem;
+}
