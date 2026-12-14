@@ -1,3 +1,4 @@
+/* General styles */
 body {
   margin: 0;
   background-color: #fff8ef;
@@ -23,6 +24,10 @@ p {
 main p {
   line-height: 1.6;
 }
+
+/* Promo banner */
+
+/* Dishes and drinks */
 section {
   margin: 32px 0;
   padding: 24px;
@@ -36,6 +41,9 @@ article {
   border-bottom: 1px solid #e5d5c8;
 }
 
+/* Desserts */
+
+/* Footer */
 footer {
   margin-top: 40px;
   padding: 24px;
