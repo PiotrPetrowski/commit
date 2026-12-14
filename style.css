@@ -26,6 +26,18 @@ main p {
 }
 
 /* Promo banner */
+.promo-banner {
+  padding: 16px;
+  background-color: #8b3a2b;
+  color: #fff8ef;
+  text-align: center;
+  font-weight: bold;
+}
+
+.promo-banner p {
+  margin: 0;
+  font-size: 1.2rem;
+}
 
 /* Dishes and drinks */
 section {
@@ -40,6 +52,7 @@ article {
   padding: 12px;
   border-bottom: 1px solid #e5d5c8;
 }
+
 /* Desserts */
 #desserts {
   border: 2px solid #d99a5b;
@@ -52,16 +65,4 @@ footer {
   padding: 24px;
   background-color: #30251f;
   color: #fff8ef;
-}
-.promo-banner {
-  padding: 16px;
-  background-color: #8b3a2b;
-  color: #fff8ef;
-  text-align: center;
-  font-weight: bold;
-}
-/* Promo banner */
-.promo-banner p {
-  margin: 0;
-  font-size: 1.2rem;
 }
