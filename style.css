@@ -40,8 +40,11 @@ article {
   padding: 12px;
   border-bottom: 1px solid #e5d5c8;
 }
-
 /* Desserts */
+#desserts {
+  border: 2px solid #d99a5b;
+  background-color: #fff1dc;
+}
 
 /* Footer */
 footer {
